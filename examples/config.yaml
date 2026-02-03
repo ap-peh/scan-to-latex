@@ -1,0 +1,6 @@
+poppler_path: pdftoppm
+tesseract_path: tesseract
+pandoc_path: pandoc
+languages: deu+eng
+psm: 1
+oem: 1

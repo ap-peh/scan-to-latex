@@ -1,0 +1,6 @@
+poppler_path: "D:/tools/poppler/poppler-25.12.0/Library/bin/pdftoppm.exe"
+tesseract_path: "C:/Users/ann97517/AppData/Local/Programs/Tesseract-OCR/tesseract.exe"
+pandoc_path: "C:/Program Files/Pandoc/pandoc.exe"
+languages: deu
+psm: 1
+oem: 1

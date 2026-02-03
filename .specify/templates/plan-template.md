@@ -31,7 +31,17 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- Cross-platform execution must be preserved (Python orchestrates external tools).
+- External binaries must be replaceable via configuration (no hard-coded paths).
+- OCR output must be deterministic and reproducible.
+- Intermediate artefacts (PNG, hOCR) must be preserved for debugging.
+- The pipeline must degrade gracefully (e.g., no formula recognition → plain text).
+- No cloud access. All processing is offline.
+- Tools must remain modular: PDF converter (Poppler), OCR (Tesseract), converter (Pandoc).
+- User may run the pipeline under Windows, Linux, or macOS.
+- Poppler installation path may differ per OS.
+- Tesseract binary names and paths differ by OS.
+- PDF input documents may contain mixed German/English text.
 
 ## Project Structure
 

@@ -1,0 +1,28 @@
+type: object
+properties:
+  poppler_path:
+    type: string
+    description: Path to pdftoppm executable
+  tesseract_path:
+    type: string
+    description: Path to tesseract executable
+  pandoc_path:
+    type: string
+    description: Path to pandoc executable
+  languages:
+    type: string
+    default: "deu+eng"
+    description: Tesseract language codes
+  psm:
+    type: integer
+    minimum: 0
+    maximum: 13
+    default: 1
+    description: Page segmentation mode
+  oem:
+    type: integer
+    minimum: 0
+    maximum: 3
+    default: 1
+    description: OCR engine mode
+required: []

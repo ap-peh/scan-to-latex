@@ -1,0 +1,47 @@
+openapi: 3.0.0
+info:
+  title: OCR-to-LaTeX Pipeline CLI
+  version: 1.0.0
+  description: Command-line interface for PDF to LaTeX conversion
+
+paths:
+  /convert:
+    post:
+      summary: Convert PDF to LaTeX
+      parameters:
+        - name: input
+          in: query
+          required: true
+          schema:
+            type: string
+            description: Path to input PDF file
+        - name: output
+          in: query
+          required: false
+          schema:
+            type: string
+            description: Path for output LaTeX file (default: input.tex)
+        - name: config
+          in: query
+          required: false
+          schema:
+            type: string
+            description: Path to config YAML file
+        - name: lang
+          in: query
+          required: false
+          schema:
+            type: string
+            description: OCR languages (default: deu+eng)
+      responses:
+        '200':
+          description: Successful conversion
+          content:
+            text/plain:
+              schema:
+                type: string
+                description: LaTeX content written to output file
+        '400':
+          description: Invalid input
+        '500':
+          description: Processing error
